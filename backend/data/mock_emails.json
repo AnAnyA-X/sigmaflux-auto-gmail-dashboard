@@ -1,0 +1,438 @@
+[
+  {
+    "id": "em-001",
+    "senderName": "Elena Vance",
+    "senderEmail": "elena.vance@northstarvc.com",
+    "senderRole": "Partner, Northstar Ventures",
+    "avatarColor": "#4F46E5",
+    "subject": "Q4 Term Sheet Redlines — Need Sign-off Before 5 PM",
+    "snippet": "Attached are the final redlines on Section 4.2 liquidation preferences. Can you confirm if your counsel approves before our 5 PM board call?",
+    "body": [
+      "Hi there,",
+      "Our legal team just turned around the final redlines on the Q4 bridge term sheet. The only substantive change is in Section 4.2 regarding pro-rata participation rights.",
+      "Could you confirm with your counsel and reply by 4:30 PM today so we can circulate the clean execution copy ahead of the 5:00 PM investment committee call?",
+      "Best,\nElena"
+    ],
+    "timestamp": "Today, 10:42 AM",
+    "dateGroup": "today",
+    "priority": "urgent",
+    "actionStatus": "reply_needed",
+    "emailType": "important_information",
+    "category": "important_updates",
+    "classificationReason": "Direct deadline today (\"before 5 PM\") from an active investor requesting explicit sign-off.",
+    "isPriorityInbox": true,
+    "isDone": false,
+    "suggestedReplies": [
+      "Thanks Elena — forwarding to counsel now and will confirm by 3:30 PM.",
+      "Reviewed Section 4.2. We are aligned on the pro-rata wording; clean copy looks good."
+    ]
+  },
+  {
+    "id": "em-002",
+    "senderName": "AWS Billing & Security",
+    "senderEmail": "no-reply@amazonaws.com",
+    "senderRole": "Cloud Infrastructure Alert",
+    "avatarColor": "#DC2626",
+    "subject": "[Action Required] IAM Root Key Rotation & Budget Threshold 92%",
+    "snippet": "Your production account has reached 92% of the monthly $2,400 budget and has an unrotated access key older than 90 days.",
+    "body": [
+      "Hello Account Administrator,",
+      "Two automated checks triggered on your primary AWS organization account (prod-us-east-1):",
+      "1. Monthly spend has reached $2,208 (92% of your configured $2,400 alert threshold), driven primarily by RDS snapshot storage.",
+      "2. An IAM access key for service-user `ci-deploy-legacy` is 94 days old. Rotate or deactivate this key within 48 hours to maintain compliance."
+    ],
+    "timestamp": "Today, 9:15 AM",
+    "dateGroup": "today",
+    "priority": "urgent",
+    "actionStatus": "action_needed",
+    "emailType": "important_information",
+    "category": "important_updates",
+    "classificationReason": "Security compliance deadline (48h key rotation) combined with 92% cloud budget alert.",
+    "isPriorityInbox": true,
+    "isDone": false
+  },
+  {
+    "id": "em-003",
+    "senderName": "Marcus Chen",
+    "senderEmail": "m.chen@acmecorp.io",
+    "senderRole": "VP of Engineering, Acme",
+    "avatarColor": "#0284C7",
+    "subject": "Re: Enterprise Pilot Kickoff & SOC2 Questionnaire",
+    "snippet": "We are ready to kick off the 30-day pilot next Monday. Please share the completed SOC2 Type II summary and confirm attendees.",
+    "body": [
+      "Hey,",
+      "Great speaking yesterday. Our security team signed off on moving forward with the 30-day enterprise pilot starting Monday.",
+      "Before we provision your sandbox tenant, could you reply with the latest SOC2 Type II summary PDF and confirm who from your engineering team will join the 11 AM kickoff?",
+      "Thanks,\nMarcus"
+    ],
+    "timestamp": "Today, 8:50 AM",
+    "dateGroup": "today",
+    "priority": "urgent",
+    "actionStatus": "reply_needed",
+    "emailType": "important_information",
+    "category": "important_updates",
+    "classificationReason": "Customer pilot kickoff depends on sending SOC2 summary and confirming attendees.",
+    "isPriorityInbox": true,
+    "isDone": false,
+    "suggestedReplies": [
+      "Hi Marcus, attaching our SOC2 Type II summary. Alex and I will join Monday at 11 AM.",
+      "Thanks Marcus! I will send over the SOC2 packet this afternoon and confirm our attendee list."
+    ]
+  },
+  {
+    "id": "em-004",
+    "senderName": "Priya Nair",
+    "senderEmail": "priya@designguild.co",
+    "senderRole": "Contract Product Designer",
+    "avatarColor": "#0D9488",
+    "subject": "Updated Onboarding Flow Prototypes — Feedback Needed",
+    "snippet": "Published v3 of the Figma onboarding prototype with the simplified permission step. Let me know if the copy works for engineering.",
+    "body": [
+      "Hi!",
+      "I just pushed v3 of the onboarding flow in Figma, incorporating your notes on reducing friction during workspace setup.",
+      "Whenever you have 10 minutes, take a look at frames 12–18 and leave comments on the empty-state copy before Thursday sprint planning.",
+      "Cheers,\nPriya"
+    ],
+    "timestamp": "Yesterday, 6:18 PM",
+    "dateGroup": "yesterday",
+    "priority": "normal",
+    "actionStatus": "action_needed",
+    "emailType": "important_information",
+    "category": "important_updates",
+    "classificationReason": "Internal design review requested before Thursday sprint planning.",
+    "isPriorityInbox": true,
+    "isDone": false,
+    "suggestedReplies": [
+      "Looks clean! Reviewing frames 12–18 this afternoon and will leave comments directly in Figma."
+    ]
+  },
+  {
+    "id": "em-005",
+    "senderName": "Daniel Ortiz",
+    "senderEmail": "dortiz@stripe-partner-ops.com",
+    "senderRole": "Partner Solutions",
+    "avatarColor": "#6366F1",
+    "subject": "Re: Payout Descriptor Verification",
+    "snippet": "Thanks for submitting the business registration docs. Our underwriting team is reviewing and will update you within 2 business days.",
+    "body": [
+      "Hi,",
+      "Confirming we received your updated Articles of Incorporation for the payout descriptor change.",
+      "No further action is needed from your side right now—we are awaiting final underwriting sign-off and will notify you within 2 business days."
+    ],
+    "timestamp": "Yesterday, 2:05 PM",
+    "dateGroup": "yesterday",
+    "priority": "normal",
+    "actionStatus": "awaiting_response",
+    "emailType": "important_information",
+    "category": "important_updates",
+    "classificationReason": "Thread is active for a financial setup, currently waiting on external underwriting response.",
+    "isPriorityInbox": true,
+    "isDone": false
+  },
+  {
+    "id": "em-006",
+    "senderName": "Hannah Brooks",
+    "senderEmail": "hannah@techsummit.org",
+    "senderRole": "Program Committee",
+    "avatarColor": "#D97706",
+    "subject": "Invitation: AI Productivity Panel Speaker Slot (May 14)",
+    "snippet": "We loved your recent write-up on inbox triage workflows and would love to invite you to join our 30-minute founder panel in San Francisco.",
+    "body": [
+      "Hello,",
+      "I am reaching out on behalf of the TechSummit Program Committee. We read your engineering post on deterministic vs. LLM email triage and would be thrilled to host you on our \"Applied AI in Daily Workflows\" panel on May 14.",
+      "Travel and hotel are covered for speakers. Let us know by Friday if you are interested so we can lock the agenda.",
+      "Warmly,\nHannah Brooks"
+    ],
+    "timestamp": "Yesterday, 11:30 AM",
+    "dateGroup": "yesterday",
+    "priority": "normal",
+    "actionStatus": "reply_needed",
+    "emailType": "useful_opportunities",
+    "category": "useful_opportunities",
+    "classificationReason": "Speaking invitation with travel covered and a soft deadline (\"by Friday\").",
+    "isPriorityInbox": true,
+    "isDone": false,
+    "suggestedReplies": [
+      "Hi Hannah, thank you for the invite! I would love to participate—could you share the panel time slot?",
+      "Appreciate the invitation! Unfortunately I have a conflict on May 14, but happy to recommend a colleague."
+    ]
+  },
+  {
+    "id": "em-007",
+    "senderName": "Y Combinator Startup School",
+    "senderEmail": "events@startupschool.org",
+    "senderRole": "Founder Network",
+    "avatarColor": "#EA580C",
+    "subject": "B2B SaaS Office Hours & Cloud Credits Cohort Open",
+    "snippet": "Applications are open for the Spring B2B SaaS feedback cohort, including $15k in partner compute credits for eligible teams.",
+    "body": [
+      "Hi Founder,",
+      "We opened registrations for our Spring B2B SaaS Office Hours. Selected teams get 1:1 product teardowns and access to $15,000 in partner compute credits.",
+      "Applications close in 10 days."
+    ],
+    "timestamp": "2 days ago",
+    "dateGroup": "this_week",
+    "priority": "normal",
+    "actionStatus": "action_needed",
+    "emailType": "useful_opportunities",
+    "category": "useful_opportunities",
+    "classificationReason": "High-value startup credit & mentorship opportunity with a 10-day window.",
+    "isPriorityInbox": false,
+    "isDone": false
+  },
+  {
+    "id": "em-008",
+    "senderName": "Alex Rivera (Recruiting)",
+    "senderEmail": "alex@talentbridge.dev",
+    "senderRole": "Staff Frontend Referral",
+    "avatarColor": "#059669",
+    "subject": "Warm Intro: Senior Design Engineer Looking for Seed-Stage Role",
+    "snippet": "Passing along Maya Lin’s portfolio—ex-Linear design engineer relocating next month and open to founding frontend roles.",
+    "body": [
+      "Hey,",
+      "Quick warm intro: Maya Lin (previously Design Engineer at Linear) reached out looking for an early-stage AI productivity team.",
+      "Let me know if you want me to connect you two directly this week."
+    ],
+    "timestamp": "3 days ago",
+    "dateGroup": "this_week",
+    "priority": "normal",
+    "actionStatus": "reply_needed",
+    "emailType": "useful_opportunities",
+    "category": "useful_opportunities",
+    "classificationReason": "Warm candidate referral matching an open engineering/design profile.",
+    "isPriorityInbox": false,
+    "isDone": false,
+    "suggestedReplies": [
+      "Yes please, Alex! Would love an intro to Maya this week."
+    ]
+  },
+  {
+    "id": "em-009",
+    "senderName": "Cloudflare Updates",
+    "senderEmail": "changelog@notify.cloudflare.com",
+    "senderRole": "Product Release Notes",
+    "avatarColor": "#F59E0B",
+    "subject": "Workers KV Read Latency Reduced by 38% + New Dashboard",
+    "snippet": "Summary of this month’s edge runtime improvements, D1 replication updates, and deprecation timeline for legacy TLS 1.1 endpoints.",
+    "body": [
+      "Monthly Changelog:",
+      "- Workers KV global read latency improved by 38% across EU and APAC PoPs.",
+      "- Legacy TLS 1.1 endpoints will be retired in Q3; no action needed if you use default Universal SSL."
+    ],
+    "timestamp": "3 days ago",
+    "dateGroup": "this_week",
+    "priority": "low",
+    "actionStatus": "no_action_needed",
+    "emailType": "important_information",
+    "category": "important_updates",
+    "classificationReason": "Informational infrastructure changelog; no immediate breaking impact detected.",
+    "isPriorityInbox": false,
+    "isDone": false
+  },
+  {
+    "id": "em-010",
+    "senderName": "Figma",
+    "senderEmail": "news@figma.com",
+    "senderRole": "Product Marketing",
+    "avatarColor": "#8B5CF6",
+    "subject": "25% Off Annual Organization Seats — Ends Friday",
+    "snippet": "Upgrade your workspace before Friday to lock in 25% off annual Organization seats plus unlimited Dev Mode seats.",
+    "body": [
+      "Limited-time workspace offer:",
+      "Save 25% when upgrading from Professional to Organization billing before Friday at midnight PT."
+    ],
+    "timestamp": "Today, 7:10 AM",
+    "dateGroup": "today",
+    "priority": "low",
+    "actionStatus": "no_action_needed",
+    "emailType": "promotions",
+    "category": "promotions",
+    "classificationReason": "Commercial discount campaign with promotional pricing language (\"25% Off\", \"Ends Friday\").",
+    "isPriorityInbox": false,
+    "isDone": false
+  },
+  {
+    "id": "em-011",
+    "senderName": "Notion",
+    "senderEmail": "team@makenotion.com",
+    "senderRole": "Newsletter & Offers",
+    "avatarColor": "#475569",
+    "subject": "Try Notion AI Q&A Free for 14 Days in Your Workspace",
+    "snippet": "Ask questions across your team wikis, meeting notes, and project specs with a complimentary 14-day trial.",
+    "body": [
+      "Hello,",
+      "Unlock Notion AI Q&A for your entire workspace with a 14-day complimentary trial. No credit card required to preview."
+    ],
+    "timestamp": "2 days ago",
+    "dateGroup": "this_week",
+    "priority": "low",
+    "actionStatus": "no_action_needed",
+    "emailType": "promotions",
+    "category": "promotions",
+    "classificationReason": "Product upsell / free trial marketing email.",
+    "isPriorityInbox": false,
+    "isDone": false
+  },
+  {
+    "id": "em-012",
+    "senderName": "GitHub",
+    "senderEmail": "notifications@github.com",
+    "senderRole": "Repository Activity",
+    "avatarColor": "#1E293B",
+    "subject": "[sigmaflux/web-client] Dependabot bumped vite from 6.1.0 to 6.1.4",
+    "snippet": "Automated dependency update PR #142 passed CI checks (4/4) and is ready for routine merge.",
+    "body": [
+      "Dependabot opened PR #142 in sigmaflux/web-client.",
+      "All 4 CI checks passed. Release notes include minor dev-server HMR fixes."
+    ],
+    "timestamp": "Today, 6:05 AM",
+    "dateGroup": "today",
+    "priority": "low",
+    "actionStatus": "no_action_needed",
+    "emailType": "routine",
+    "category": "routine_low_priority",
+    "classificationReason": "Automated CI/Dependabot notification with passing checks and no security advisory.",
+    "isPriorityInbox": false,
+    "isDone": false
+  },
+  {
+    "id": "em-013",
+    "senderName": "Gusto Payroll",
+    "senderEmail": "notifications@gusto.com",
+    "senderRole": "Automated Receipt",
+    "avatarColor": "#10B981",
+    "subject": "Payroll Debit Confirmation — November Bi-Weekly Run",
+    "snippet": "Your scheduled payroll debit of $18,420.00 has been processed for payday Nov 30. No action required.",
+    "body": [
+      "This is an automated confirmation that your scheduled November payroll run was processed on time.",
+      "Pay stubs have been distributed to team members."
+    ],
+    "timestamp": "Yesterday, 9:00 AM",
+    "dateGroup": "yesterday",
+    "priority": "low",
+    "actionStatus": "no_action_needed",
+    "emailType": "routine",
+    "category": "routine_low_priority",
+    "classificationReason": "Routine recurring payroll confirmation receipt requiring no follow-up.",
+    "isPriorityInbox": false,
+    "isDone": true
+  },
+  {
+    "id": "em-014",
+    "senderName": "Google Calendar",
+    "senderEmail": "calendar-notification@google.com",
+    "senderRole": "Meeting Reminder",
+    "avatarColor": "#2563EB",
+    "subject": "Accepted: Weekly Product Sync @ Thu 10:00 AM",
+    "snippet": "Samira Patel accepted your invitation for Weekly Product Sync (Thu 10:00 AM – 10:30 AM).",
+    "body": [
+      "Samira Patel has accepted this calendar invitation."
+    ],
+    "timestamp": "4 days ago",
+    "dateGroup": "this_week",
+    "priority": "low",
+    "actionStatus": "no_action_needed",
+    "emailType": "routine",
+    "category": "routine_low_priority",
+    "classificationReason": "Automated calendar RSVP notification.",
+    "isPriorityInbox": false,
+    "isDone": false
+  },
+  {
+    "id": "em-015",
+    "senderName": "Workspace Admin Support",
+    "senderEmail": "security-verify@workspace-mail-help.tk",
+    "senderRole": "Unverified External Domain",
+    "avatarColor": "#991B1B",
+    "subject": "URGENT: Your Mailbox Storage Will Be Suspended in 2 Hours",
+    "snippet": "Click the verification portal link immediately to validate your Gmail credentials and prevent permanent mailbox deletion.",
+    "body": [
+      "Dear User,",
+      "Your mailbox quota exceeded 99.8%. Validate your password at http://workspace-mail-help.tk/verify within 2 hours or your account will be locked."
+    ],
+    "timestamp": "Today, 11:02 AM",
+    "dateGroup": "today",
+    "priority": "low",
+    "actionStatus": "no_action_needed",
+    "emailType": "spam_suspicious",
+    "category": "spam_suspicious",
+    "classificationReason": "Suspicious lookalike `.tk` domain with credential-phishing urgency (\"validate your password\").",
+    "isPriorityInbox": false,
+    "isDone": false
+  },
+  {
+    "id": "em-016",
+    "senderName": "Global SEO Partners",
+    "senderEmail": "outreach@rankboost-agency.biz",
+    "senderRole": "Cold Outreach",
+    "avatarColor": "#B91C1C",
+    "subject": "Re: Quick question about sigmaflux.io domain authority",
+    "snippet": "We noticed 14 broken backlinks on your site and can guarantee #1 Google rankings in 14 days for a flat fee.",
+    "body": [
+      "Hi Webmaster,",
+      "I am reaching out because our automated audit spotted massive traffic potential on your domain..."
+    ],
+    "timestamp": "Last week",
+    "dateGroup": "earlier",
+    "priority": "low",
+    "actionStatus": "no_action_needed",
+    "emailType": "spam_suspicious",
+    "category": "spam_suspicious",
+    "classificationReason": "Unsolicited bulk SEO solicitation using fake \"Re:\" thread prefix.",
+    "isPriorityInbox": false,
+    "isDone": false
+  },
+  {
+    "id": "em-017",
+    "senderName": "Jordan Vance",
+    "senderEmail": "jordan@vancedigital.co",
+    "senderRole": "Unknown Sender",
+    "avatarColor": "#7C3AED",
+    "subject": "Following up on the partnership deck from last month",
+    "snippet": "Hey, circling back to see if you had a chance to review our co-marketing numbers—let me know if Tuesday works for a quick call.",
+    "body": [
+      "Hi there,",
+      "Circling back on the co-marketing numbers we shared last month. We have Q1 budget left if you want to test a joint webinar.",
+      "Does Tuesday at 2 PM work for a 15-minute call?"
+    ],
+    "timestamp": "Today, 9:55 AM",
+    "dateGroup": "today",
+    "priority": "normal",
+    "actionStatus": "reply_needed",
+    "emailType": "useful_opportunities",
+    "category": "needs_review",
+    "classificationReason": "Uncertain classification: reads like a warm partnership follow-up, but sender has no prior thread history in mock inbox.",
+    "confidenceScore": 58,
+    "isUncertain": true,
+    "isPriorityInbox": false,
+    "isDone": false,
+    "suggestedReplies": [
+      "Hi Jordan, thanks for following up—could you re-send the co-marketing deck for context?"
+    ]
+  },
+  {
+    "id": "em-018",
+    "senderName": "FinOps Automated Digest",
+    "senderEmail": "alerts@mercury-digest.io",
+    "senderRole": "Financial Notification",
+    "avatarColor": "#6D28D9",
+    "subject": "Unusual Vendor Charge Flagged: $1,250.00 at CloudScale AI",
+    "snippet": "A new recurring card charge of $1,250.00 was authorized today. Confirm if this was expected or freeze the virtual card.",
+    "body": [
+      "Automated transaction notice:",
+      "Merchant: CloudScale AI | Amount: $1,250.00 | Card ending in 4829.",
+      "If you recognize this subscription, no action is needed. Otherwise, freeze the card from your dashboard."
+    ],
+    "timestamp": "Yesterday, 4:40 PM",
+    "dateGroup": "yesterday",
+    "priority": "normal",
+    "actionStatus": "action_needed",
+    "emailType": "important_information",
+    "category": "needs_review",
+    "classificationReason": "Uncertain classification: could be a routine SaaS renewal or an unauthorized charge requiring immediate freeze.",
+    "confidenceScore": 64,
+    "isUncertain": true,
+    "isPriorityInbox": false,
+    "isDone": false
+  }
+]
