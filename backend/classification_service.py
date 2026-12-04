@@ -78,7 +78,8 @@ def validate_classification(data):
     return True
 
 
-def classify_email(email):
+
+def _classify_email_once(email, user_preferences=None):
     subject = email.get("subject", "")
     sender = email.get("sender", email.get("from", ""))
     snippet = email.get("snippet", "")
@@ -95,6 +96,22 @@ Email content: {body or snippet}
 
     if not subject and not body and not snippet:
         raise ValueError("Email has no usable content")
+
+    # Add personalization instructions only when preferences exist.
+    if user_preferences:
+        personalization_context = f"""
+USER PREFERENCES:
+{json.dumps(user_preferences, ensure_ascii=False)}
+
+PERSONALIZATION RULES:
+- Use the user's interests to assess personal relevance.
+- Personal relevance may influence email_type and priority.
+- Determine action_status ONLY from what the email actually asks or expects.
+- Never change action_status merely because an email matches an interest.
+- Do not treat keyword matches alone as proof of importance.
+- Do not let user preferences override evidence of spam or suspicious content.
+"""
+        email_content += "\n" + personalization_context
 
     client = get_gemini_client()
 
@@ -120,3 +137,25 @@ Email content: {body or snippet}
         raise ValueError("Gemini returned an invalid classification schema")
 
     return result
+
+
+
+def classify_email(email, user_preferences=None):
+    if not user_preferences:
+        return _classify_email_once(email)
+
+    baseline = _classify_email_once(email)
+    personalized = _classify_email_once(email, user_preferences)
+
+    original_personalized_status = personalized["action_status"]
+
+    personalized["action_status"] = baseline["action_status"]
+
+    if original_personalized_status != baseline["action_status"]:
+        personalized["classification_reason"] = (
+            f"{personalized['classification_reason']} "
+            f"Final action status follows the email's actual request, "
+            f"not the user's personal interests."
+        )
+
+    return personalized
