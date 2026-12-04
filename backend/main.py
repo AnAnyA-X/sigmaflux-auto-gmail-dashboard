@@ -6,6 +6,7 @@ from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import RedirectResponse
 
+from email_classifier import classify_emails_batch
 from gmail_service import (
     create_oauth_authorization_url,
     exchange_code_for_token,
@@ -117,7 +118,12 @@ def get_emails(source: str = Query(default="auto")):
     if status["connected"]:
         try:
             emails = fetch_latest_gmail_emails(max_results=50)
-            return {"emails": emails, "total": len(emails), "source": "gmail_api"}
+            classified_emails = classify_emails_batch(emails)
+            return {
+                "emails": classified_emails,
+                "total": len(classified_emails),
+                "source": "gmail_api",
+            }
         except PermissionError:
             pass
         except RuntimeError as exc:
