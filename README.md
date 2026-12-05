@@ -53,7 +53,9 @@ Priority and action status are handled separately from categories.
 Screenshots of the dashboard and its main features will be added here.
 
 ### 1. Main Dashboard
+<img width="900" height="1018" alt="image" src="https://github.com/user-attachments/assets/7db3dfaa-baa5-448d-b781-825c5d7fe27f" />
 
+<img width="941" height="1110" alt="image" src="https://github.com/user-attachments/assets/67d7826f-798b-458b-8e0d-422684009a16" />
 <!-- Add main dashboard screenshot here -->
 
 ![Main Dashboard]
@@ -62,25 +64,31 @@ Screenshots of the dashboard and its main features will be added here.
 
 <!-- Add attention summary screenshot here -->
 
-![Attention Summary](screenshots/attention-summary.png)
+![Attention Summary]<img width="875" height="437" alt="image" src="https://github.com/user-attachments/assets/59097107-efad-40aa-8427-c2a5004920ed" />
+
 
 ### 3. Category Sections
 
 <!-- Add category sections screenshot here -->
 
-![Email Categories](screenshots/categories.png)
+![Email Categories]<img width="902" height="975" alt="image" src="https://github.com/user-attachments/assets/48833dbd-faf3-476a-b4ca-65b63daf579b" />
+<img width="880" height="687" alt="image" src="https://github.com/user-attachments/assets/62db8083-74d3-4507-9139-70782449e2bf" />
+
+
 
 ### 4. Email Details
 
 <!-- Add email details screenshot here -->
 
-![Email Details](screenshots/email-details.png)
+![Email Details]<img width="871" height="557" alt="image" src="https://github.com/user-attachments/assets/183c137c-4749-4a04-8a04-b58bdaefb639" />
+
 
 ### 5. Reply Composer
 
 <!-- Add reply composer screenshot here -->
 
-![Reply Composer](screenshots/reply-composer.png)
+![Reply Composer]<img width="785" height="492" alt="image" src="https://github.com/user-attachments/assets/b09b7094-390b-4a27-b65d-08777c63b621" />
+
 
 ## Tech Stack
 
